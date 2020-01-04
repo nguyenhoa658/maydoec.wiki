@@ -12,7 +12,7 @@ Như bạn có thể tưởng tượng một cách cẩn thận, làm bay hơi n
 
 Đo độ dẫn điện
 
-Độ dẫn điện là một phép đo nhanh hơn nhiều để thực hiện. Hai tấm có khoảng cách đã biết giữa chúng có tiềm năng điện áp dụng cho chúng. Hiện tại có thể được đo. Hiện nay việc đo độ dẫn điện được sử dụng bằng **[https://dienmaybaongoc.vn/may-do-do-dan-ec.html](máy đo EC)** đơn giản và nhanh hơn.
+Độ dẫn điện là một phép đo nhanh hơn nhiều để thực hiện. Hai tấm có khoảng cách đã biết giữa chúng có tiềm năng điện áp dụng cho chúng. Hiện tại có thể được đo. Hiện nay việc đo độ dẫn điện được sử dụng bằng **[máy đo EC](https://dienmaybaongoc.vn/may-do-do-dan-ec.html)** đơn giản và nhanh hơn.
 
 Đơn vị dẫn điện SI là siemens trên mét. Các phép đo độ dẫn được sử dụng thường xuyên trong nhiều ứng dụng công nghiệp và môi trường như một cách nhanh chóng, rẻ tiền và đáng tin cậy để đo hàm lượng ion trong một giải pháp. Ví dụ, việc đo độ dẫn của sản phẩm là một cách điển hình để theo dõi và liên tục xu hướng hiệu suất của các hệ thống lọc nước. (Độ dẫn điện, nd)
 
