@@ -20,4 +20,4 @@ Thường gặp trong công nghiệp là đơn vị truyền thống μS / cm. C
 
 Mặc dù độ dẫn điện và TDS có liên quan chặt chẽ với nhau như chúng ta đã thấy chúng là các phép đo hoàn toàn khác nhau. Đối với nguyên tắc chung, nếu bạn đo vật liệu vô cơ hòa tan như muối, máy đo độ dẫn sẽ đưa ra giá trị gần đúng hợp lý của giá trị, nhưng nếu bạn đang cố đo TDS của một mẫu hữu cơ như nước ao, thì việc đọc sẽ không chính xác.
 
-Nếu bạn có nhu cầu **[https://dienmaycokhi.vn/may-do-do-dan-ec](may do do dan EC)** thì xin vui lòng liên hệ với chúng tôi qua hotline: 0978.455.263
+Nếu bạn có nhu cầu **[may do do dan EC](https://dienmaycokhi.vn/may-do-do-dan-ec)** thì xin vui lòng liên hệ với chúng tôi qua hotline: 0978.455.263
